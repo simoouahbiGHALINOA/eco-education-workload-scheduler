@@ -1,22 +1,31 @@
-use eco_education_workload_scheduler::{Item, select};
+use eco_education_workload_scheduler::{Task, schedule};
 
 fn main() {
-    let items = [
-        Item {
-            id: "primary".into(),
+    let tasks = [
+        Task {
+            id: "course-orientation".into(),
+            priority: 8,
+            active: true,
+            dependencies: vec![],
+            time_slot: "monday-09:00".into(),
+            resources: vec!["room-101".into(), "instructor-lee".into()],
+        },
+        Task {
+            id: "learner-workshop".into(),
             priority: 5,
             active: true,
-        },
-        Item {
-            id: "secondary".into(),
-            priority: 2,
-            active: true,
+            dependencies: vec!["course-orientation".into()],
+            time_slot: "monday-10:00".into(),
+            resources: vec!["room-101".into(), "instructor-lee".into()],
         },
     ];
-    match select(&items, 1) {
-        Ok(selection) => println!("Education operations: {:?}", selection.selected),
+    match schedule(&tasks, 10) {
+        Ok(result) => {
+            println!("Scheduled: {:?}", result.scheduled_ids);
+            println!("Unscheduled: {:?}", result.unscheduled);
+        }
         Err(error) => {
-            eprintln!("selection failed: {error:?}");
+            eprintln!("schedule failed: {error:?}");
             std::process::exit(1);
         }
     }

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Deterministic academic and training workload scheduling in Rust.">
+    <title>ECO Education Workload Scheduler</title>
+    <style>
+      :root { color-scheme: light; font-family: system-ui, sans-serif; color: #17352b; background: #f3f7f4; }
+      body { max-width: 860px; margin: 0 auto; padding: 3rem 1.25rem; line-height: 1.65; }
+      main { background: white; border: 1px solid #d5e4d9; border-radius: 1rem; padding: 2rem; }
+      h1 { line-height: 1.2; color: #145a3b; }
+      code { background: #eef4ef; border-radius: .25rem; padding: .1rem .35rem; }
+      a { color: #086c4a; }
+      li { margin: .45rem 0; }
+      footer { color: #52665a; font-size: .9rem; margin-top: 1.5rem; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>ECO Education Workload Scheduler</h1>
+      <p>A deterministic Rust scheduler for academic and training workloads. Build schedules that respect prerequisites, priority, capacity limits, and shared rooms, instructors, or learner groups.</p>
+      <h2>Scheduling guarantees</h2>
+      <ul>
+        <li>Rejects duplicate IDs, missing dependencies, and dependency cycles.</li>
+        <li>Schedules ready tasks by descending priority, with stable ID tie-breaking.</li>
+        <li>Prevents shared resources from being double-booked in the same time slot.</li>
+        <li>Explains unscheduled tasks as dependency-blocked, conflicted, or limit-deferred.</li>
+      </ul>
+      <h2>Get started</h2>
+      <p>Run the sample with <code>cargo run</code>; validate with <code>cargo test --all-targets</code>.</p>
+      <p><a href="architecture.md">Architecture</a> · <a href="https://github.com/simoouahbiGHALINOA/eco-education-workload-scheduler">Source repository</a></p>
+      <footer>Rust library and CLI · ECO-SYS Education</footer>
+    </main>
+  </body>
+</html>
