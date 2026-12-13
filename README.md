@@ -75,13 +75,13 @@ for related projects and shared tooling.
 </div>
 
 <!-- ECO-SYS PROFILE START -->
-## 🌿 Project and live website
+## 🎓 📚 📅 ⏱️ 🧰 🍯 🐺 Education Workload Scheduler
 
-**Education Workload Scheduler** - Deterministic education workload scheduling with dependency validation, priority ordering, capacity limits, and resource conflict checks.
+**About:** Deterministic education workload scheduling with dependency validation, priority ordering, capacity limits, and resource conflict checks.
 
 🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-education-workload-scheduler/](https://simoouahbighalinoa.github.io/eco-education-workload-scheduler/)
 
-🌍 This repository is part of ECO-SYS. Developers, researchers, educators, and community members are invited to explore the project, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
 
 ✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
